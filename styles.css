@@ -7,8 +7,10 @@ body {
 header { 
     background: #333; 
     color: white; 
-    padding: 15px; 
-    text-align: center; 
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;  
+    align-items: center;
 }
 nav a { 
     color: white; 
@@ -20,9 +22,10 @@ nav a:hover {
     color: #ffd700;
 }
 main { 
-    padding: 20px; 
+    padding: 15px 25px; 
     min-height: 300px; 
-    background: white; 
+    background: white;
+    height: 550px; 
 }
 footer { 
     background: #333; 
